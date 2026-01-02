@@ -1,4 +1,4 @@
-# Branded Weather Widget - EcoLife Solutions
+# Chapter - 3 Branded Weather Widget - EcoLife Solutions
 
 This project is a desktop weather widget created for the fictional company "EcoLife Solutions," which specializes in sustainable living and environmental technology. The widget is designed to align with the company's brand values and serve its eco-conscious user base.
 
