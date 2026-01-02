@@ -1,4 +1,4 @@
-# Personal Diary Manager - JavaFX GUI Version
+#Chapter 4 Personal Diary Manager - JavaFX GUI Version
 
 A modern, feature-rich personal diary application built with JavaFX and web technologies. This application combines the power of Java for backend operations with the flexibility of HTML/CSS for a beautiful, responsive user interface.
 
